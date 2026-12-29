@@ -1,15 +1,15 @@
 {
-  "version": "0.1.1",
-  "notes": "- 손글씨 서명: \"서명\"을 눌러 마우스·터치·펜으로 쓰고, 문서 위에서 옮기거나 크기를 바꿔 넣을 수 있어요\n- 서명한 문서는 새 파일로 저장돼요(Ctrl+S). 원본은 바뀌지 않고, 암호가 걸린 파일은 암호가 그대로 남아요\n- 긴 문서를 보다가 짧은 문서를 열면 화면이 멈출 수 있던 문제를 고쳤어요",
-  "pub_date": "2026-12-29T00:18:19.881Z",
+  "version": "0.2.0",
+  "notes": "- 글자 복사: 문서의 글자를 끌어서 선택하고 Ctrl+C로 복사할 수 있어요. 두 번 누르면 낱말 하나가 선택돼요\n- 글자 넣기: \"글자\"를 누르고 원하는 자리를 눌러 바로 입력할 수 있어요. 크기와 색을 고르고, 옮기고, 다시 고칠 수 있어요\n- 붙여넣기: 다른 곳에서 복사한 글을 Ctrl+V로 문서에 넣을 수 있어요. 넣은 글과 서명도 복사해서 다른 쪽에 붙일 수 있어요\n- 넣은 글은 진짜 글자로 저장돼서 검색하고 복사할 수 있고, 글꼴이 없는 컴퓨터에서도 똑같이 보여요\n\n(빌드 071e25f)",
+  "pub_date": "2026-12-29T01:31:35.479Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQndvUFR6Z0ltTFJ1ckhkZ1QwY01obWZKL1ZXcW1CQWE0a0Mza3JBMDE2WnBCUkpOQ2kyaFd0NVZXSW1DWDVSTVRLc2YvQXVUdzQ3Y2NBeGFGTXViNXZCZmxyZzN6QXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTAzNDk3CWZpbGU6VGVhY2hlclBERl8wLjEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjEKVnZmMmNTNmhrSUpUdm5GU054Q3o2eXo3dzlwdUc3T2UwWThudU9XQ3FBSXk2ZmltTXljMW5HMUFPdWlsaGVRb3E1RjM5ZEsyMXZaMm9EQmc0VEg3QWc9PQo=",
-      "url": "https://github.com/jilreogel8861/pdf-program-releases/releases/download/v0.1.1/TeacherPDF_0.1.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQndvUFR6Z0ltTFNlNlFMdXdZbFRZY3ZxMTJyUE14UytQeTlUQ25SMWR1Nms1SE1IbkhvQ1BrY0EzeUtzbnhKaWdFZ3g1ZStQNDJjTkJmTlZ4aTdyQXVRVTZBdlBhRFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTA3ODkyCWZpbGU6VGVhY2hlclBERl8wLjIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjAKbzl5SEF0QnUvREZnL1ZJWm1MSUgrNlI5czRCdUE3cngvbGJlYUJOTDVDK2h4eUsvNjhMbGNrbHpmMVpMbHhtOHhaU01TOU5QRFJwK2FUWlhyU0JTQkE9PQo=",
+      "url": "https://github.com/jilreogel8861/pdf-program-releases/releases/download/v0.2.0/TeacherPDF_0.2.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQndvUFR6Z0ltTFJ1ckhkZ1QwY01obWZKL1ZXcW1CQWE0a0Mza3JBMDE2WnBCUkpOQ2kyaFd0NVZXSW1DWDVSTVRLc2YvQXVUdzQ3Y2NBeGFGTXViNXZCZmxyZzN6QXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTAzNDk3CWZpbGU6VGVhY2hlclBERl8wLjEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjEKVnZmMmNTNmhrSUpUdm5GU054Q3o2eXo3dzlwdUc3T2UwWThudU9XQ3FBSXk2ZmltTXljMW5HMUFPdWlsaGVRb3E1RjM5ZEsyMXZaMm9EQmc0VEg3QWc9PQo=",
-      "url": "https://github.com/jilreogel8861/pdf-program-releases/releases/download/v0.1.1/TeacherPDF_0.1.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQndvUFR6Z0ltTFNlNlFMdXdZbFRZY3ZxMTJyUE14UytQeTlUQ25SMWR1Nms1SE1IbkhvQ1BrY0EzeUtzbnhKaWdFZ3g1ZStQNDJjTkJmTlZ4aTdyQXVRVTZBdlBhRFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTA3ODkyCWZpbGU6VGVhY2hlclBERl8wLjIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjAKbzl5SEF0QnUvREZnL1ZJWm1MSUgrNlI5czRCdUE3cngvbGJlYUJOTDVDK2h4eUsvNjhMbGNrbHpmMVpMbHhtOHhaU01TOU5QRFJwK2FUWlhyU0JTQkE9PQo=",
+      "url": "https://github.com/jilreogel8861/pdf-program-releases/releases/download/v0.2.0/TeacherPDF_0.2.0_x64-setup.exe"
     }
   }
 }
