@@ -1,15 +1,15 @@
 {
-  "version": "0.1.0",
-  "notes": "- 첫 버전(뼈대): PDF 열기(파일 고르기·끌어다 놓기·암호 파일), 쪽 넘겨 보기, 확대·축소, 너비 맞춤\n- 하루 한 번 새 버전 확인과 \"지금 설치 / 나중에\"",
-  "pub_date": "2026-12-28T06:31:25.721Z",
+  "version": "0.1.1",
+  "notes": "- 손글씨 서명: \"서명\"을 눌러 마우스·터치·펜으로 쓰고, 문서 위에서 옮기거나 크기를 바꿔 넣을 수 있어요\n- 서명한 문서는 새 파일로 저장돼요(Ctrl+S). 원본은 바뀌지 않고, 암호가 걸린 파일은 암호가 그대로 남아요\n- 긴 문서를 보다가 짧은 문서를 열면 화면이 멈출 수 있던 문제를 고쳤어요",
+  "pub_date": "2026-12-29T00:18:19.881Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQndvUFR6Z0ltTFV0OFNyVC8rUDFWeFk1ajNjczBwRlF0a01KOUY2SGpGZW1BWFdoNmJHMVBNSnhXNjkrRW5oblhIdzdhNUwzcVM2aVlQVnhqYUFaWlFIN29oR1ZEdWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDM5NDc4CWZpbGU6VGVhY2hlclBERl8wLjEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjAKNGthQy9OVHlKbkpidDc2SWRMQ04zcVpkS1RncEFyYUs0L29TQ05xVUlXK2ZwZEJ2enRMWDhoSkU3VDhVN1Vaa0dROVdqOWUrOTdsV1VTK0FjYTYyRFE9PQo=",
-      "url": "https://github.com/jilreogel8861/pdf-program-releases/releases/download/v0.1.0/TeacherPDF_0.1.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQndvUFR6Z0ltTFJ1ckhkZ1QwY01obWZKL1ZXcW1CQWE0a0Mza3JBMDE2WnBCUkpOQ2kyaFd0NVZXSW1DWDVSTVRLc2YvQXVUdzQ3Y2NBeGFGTXViNXZCZmxyZzN6QXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTAzNDk3CWZpbGU6VGVhY2hlclBERl8wLjEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjEKVnZmMmNTNmhrSUpUdm5GU054Q3o2eXo3dzlwdUc3T2UwWThudU9XQ3FBSXk2ZmltTXljMW5HMUFPdWlsaGVRb3E1RjM5ZEsyMXZaMm9EQmc0VEg3QWc9PQo=",
+      "url": "https://github.com/jilreogel8861/pdf-program-releases/releases/download/v0.1.1/TeacherPDF_0.1.1_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQndvUFR6Z0ltTFV0OFNyVC8rUDFWeFk1ajNjczBwRlF0a01KOUY2SGpGZW1BWFdoNmJHMVBNSnhXNjkrRW5oblhIdzdhNUwzcVM2aVlQVnhqYUFaWlFIN29oR1ZEdWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDM5NDc4CWZpbGU6VGVhY2hlclBERl8wLjEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjAKNGthQy9OVHlKbkpidDc2SWRMQ04zcVpkS1RncEFyYUs0L29TQ05xVUlXK2ZwZEJ2enRMWDhoSkU3VDhVN1Vaa0dROVdqOWUrOTdsV1VTK0FjYTYyRFE9PQo=",
-      "url": "https://github.com/jilreogel8861/pdf-program-releases/releases/download/v0.1.0/TeacherPDF_0.1.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQndvUFR6Z0ltTFJ1ckhkZ1QwY01obWZKL1ZXcW1CQWE0a0Mza3JBMDE2WnBCUkpOQ2kyaFd0NVZXSW1DWDVSTVRLc2YvQXVUdzQ3Y2NBeGFGTXViNXZCZmxyZzN6QXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTAzNDk3CWZpbGU6VGVhY2hlclBERl8wLjEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjEKVnZmMmNTNmhrSUpUdm5GU054Q3o2eXo3dzlwdUc3T2UwWThudU9XQ3FBSXk2ZmltTXljMW5HMUFPdWlsaGVRb3E1RjM5ZEsyMXZaMm9EQmc0VEg3QWc9PQo=",
+      "url": "https://github.com/jilreogel8861/pdf-program-releases/releases/download/v0.1.1/TeacherPDF_0.1.1_x64-setup.exe"
     }
   }
 }
