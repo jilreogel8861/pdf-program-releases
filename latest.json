@@ -1,15 +1,15 @@
 {
-  "version": "0.3.0",
-  "notes": "- 합치기: 여러 PDF와 사진을 원하는 순서로 이어 파일 하나로 만들 수 있어요\n- 나누기: 필요한 쪽만 뽑거나(예: 1-3, 5) 몇 쪽씩 여러 파일로 나눌 수 있어요\n- 쪽 정리: 작은 쪽 그림을 보면서 순서를 바꾸고, 돌리고, 지울 수 있어요\n- 표시하기: 형광펜, 밑줄, 취소선, 펜, 네모, 동그라미, 화살표와 ✓ ○ ✕ · 확인 도장을 넣을 수 있어요\n- 그림 넣기: 사진, 직인, 로고를 넣거나 Ctrl+V로 붙여넣을 수 있어요\n- 고쳐 쓰기: 틀린 곳을 흰색으로 덮고 새로 쓸 수 있어요\n- 개인정보 지우기: 칠한 곳의 내용을 되살릴 수 없게 지워서 저장해요\n- 되돌리기(Ctrl+Z), 글자 찾기(Ctrl+F), 인쇄(Ctrl+P)\n- 쪽 번호 넣기, 용량 줄이기, 암호 걸기와 없애기\n- 원본은 언제나 그대로 두고 새 파일로 저장해요\n\n(빌드 c8039e3)",
-  "pub_date": "2026-12-29T03:27:32.871Z",
+  "version": "0.4.0",
+  "notes": "- 합치기: 쪽 그림을 보면서 끌어서 순서를 바꿀 수 있어요. 여러 파일의 쪽을 섞거나 필요 없는 쪽을 뺄 수도 있어요\n- 합치면서 바로 쪽 번호를 넣을 수 있어요\n- 영역 복사: \"영역\"을 누르거나 Alt를 누른 채 네모로 끌면 그 안의 글자나 그림을 복사할 수 있어요. 스캔한 문서도 그림으로 복사돼요\n- 고른 글자나 영역을 끌어다 놓으면 그 자리에 붙어요\n- 글자를 끌면 바로 복사되게 켤 수 있어요. 세 번 누르면 한 줄, Ctrl+A는 한 쪽을 모두 골라요\n- 넣은 글·그림·서명을 Ctrl을 누른 채 눌러 여러 개 고르고 함께 옮길 수 있어요. Ctrl을 누르고 끌면 하나 더 생겨요\n- 넣은 것을 다른 쪽으로 끌어 옮길 수 있고, 가운데나 옆의 것과 줄이 저절로 맞아요\n- 스페이스를 누른 채 끌거나 휠 단추로 끌면 화면이 움직여요\n\n(빌드 92cf3b8)",
+  "pub_date": "2026-12-29T06:19:46.048Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQndvUFR6Z0ltTGVDZ3VFM2owQXphUFd0VmpLcXQxUGNhc0JNQ2JGVUdyenZGUWhkb3hGWlg4Vk5vVmYwemJZYjB6TnZqamF5amxDNWY2TWpPUTkvQnNYV0cxdnlHTUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTE0ODQ5CWZpbGU6VGVhY2hlclBERl8wLjMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjAKeFZpampQWUhoc2xTdlhKNjl6S2g2bjdzT2xlQ0g2ZnB3bUpjU2h0cktGZ2MzbTZnQXoyaURJRkZOc3Yzc2t5UzRWNldMTTZwRFRndkEvdVg4cjc1Q2c9PQo=",
-      "url": "https://github.com/jilreogel8861/pdf-program-releases/releases/download/v0.3.0/TeacherPDF_0.3.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQndvUFR6Z0ltTGJJaDhycHZvMFJjcU0zSy9peW1wamtDbktMRWhHRnRwRy9YWlMxM3c5djBTSzNaeGN1WHd0aTduT0w0S2l5QW1GeTNiM2E3K1dvKytLZHFWVEdFVWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTI1MTgyCWZpbGU6VGVhY2hlclBERl8wLjQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjAKWFlTNUVmT05hcmZwdXBWdkV2YVlaT1Rlbm5PU3BlMDRWTGlmTU5QWVZsVUo4dXBEd1FCS0RwbTBHVStNQk40SjN6SnA3WlNmWWR2MkFSVzJuTlFMQ0E9PQo=",
+      "url": "https://github.com/jilreogel8861/pdf-program-releases/releases/download/v0.4.0/TeacherPDF_0.4.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQndvUFR6Z0ltTGVDZ3VFM2owQXphUFd0VmpLcXQxUGNhc0JNQ2JGVUdyenZGUWhkb3hGWlg4Vk5vVmYwemJZYjB6TnZqamF5amxDNWY2TWpPUTkvQnNYV0cxdnlHTUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTE0ODQ5CWZpbGU6VGVhY2hlclBERl8wLjMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjAKeFZpampQWUhoc2xTdlhKNjl6S2g2bjdzT2xlQ0g2ZnB3bUpjU2h0cktGZ2MzbTZnQXoyaURJRkZOc3Yzc2t5UzRWNldMTTZwRFRndkEvdVg4cjc1Q2c9PQo=",
-      "url": "https://github.com/jilreogel8861/pdf-program-releases/releases/download/v0.3.0/TeacherPDF_0.3.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQndvUFR6Z0ltTGJJaDhycHZvMFJjcU0zSy9peW1wamtDbktMRWhHRnRwRy9YWlMxM3c5djBTSzNaeGN1WHd0aTduT0w0S2l5QW1GeTNiM2E3K1dvKytLZHFWVEdFVWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTI1MTgyCWZpbGU6VGVhY2hlclBERl8wLjQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjAKWFlTNUVmT05hcmZwdXBWdkV2YVlaT1Rlbm5PU3BlMDRWTGlmTU5QWVZsVUo4dXBEd1FCS0RwbTBHVStNQk40SjN6SnA3WlNmWWR2MkFSVzJuTlFMQ0E9PQo=",
+      "url": "https://github.com/jilreogel8861/pdf-program-releases/releases/download/v0.4.0/TeacherPDF_0.4.0_x64-setup.exe"
     }
   }
 }
